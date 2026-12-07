@@ -1,0 +1,32 @@
+{
+  "name": "voice-dashboard",
+  "version": "1.0.0",
+  "description": "",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "setup:local": "node --env-file-if-exists=.env.local --env-file-if-exists=.env scripts/setup-local.mjs",
+    "check:omnidim": "node --env-file-if-exists=.env.local --env-file-if-exists=.env scripts/check-omnidim.mjs",
+    "create:admin": "node --env-file-if-exists=.env.local --env-file-if-exists=.env scripts/create-admin.mjs",
+    "setup:accounts": "node --env-file-if-exists=.env.local --env-file-if-exists=.env scripts/setup-accounts.mjs",
+    "lint": "tsc --noEmit"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "lucide-react": "^1.88.0",
+    "next": "^16.5.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "recharts": "^3.11.3"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "typescript": "^7.0.2"
+  }
+}
